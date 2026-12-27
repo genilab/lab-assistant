@@ -2,9 +2,26 @@
 
 [Read the manifesto](https://docs.google.com/document/d/1k-GmbRQ2VkEK8t5CYVoDRtxq4SrlJHDbIcutPmQa6Wc)
 
-We think differently about how frontier AI can serve business and society. Our vision is for people and AI agents to work together in systems whose workflows adapt and improve with experience. We ask whose needs should shape what AI systems are built to do. We look to the absent culture, the people and ways of seeing that prevailing approaches to AI leave out. We look for perspectives that change how a problem is defined and how people judge whether the system is doing a better job. Our research interests include:
+At GeniLab, we want to find the questions people overlook when they build with AI. Suppose a team asks an agent to fill the last few appointments at a clinic. The receptionist might ask why the same patients keep having to rebook. A patient who takes two buses to get there might ask why every appointment starts before the first bus arrives. We’d want both of them with us while we decide what to try.
 
-- **Thinking Together** – We study the social skills of AI agents and how those skills shape the roles people and agents play in shared decisions. We want to experiment with new interfaces and frameworks for human–AI collaboration to see how delegation affects human judgment.
-- **Self-improving AI** – We examine how AI agents use feedback from past tasks to revise their workflows and improve how they learn. We want to compare feedback methods to see which ones help agents make lasting gains on goals people set while staying within defined safety limits.
-- **AI We Can Trust** – We analyse how observability and explanations can help people understand AI decisions and judge whether a system remains reliable as it changes. We want to test whether decision records and review interfaces give people enough transparency to trace a decision and challenge or correct it.
-- **Developing with Agents** – We explore how new forms of agent-oriented software engineering can help AI-enabled CTOs design systems in which people and agents share work. We experiment with workflows that combine established software development lifecycle practices with new techniques for agent-assisted development. The goal is to learn which tasks agents can handle independently and where human judgment and oversight are essential.
+We use the phrase “absent cultures” for the experiences, traditions, and ways of knowing that have little say in how a problem gets defined. For us, creative thinking begins when someone brings one of those perspectives into the work and it changes the question. Across our four research areas, we build and test alternatives with the people who helped us see them.
+
+- **Thinking Together** – We study how people and AI agents make decisions together. When an agent reports that a group has agreed, can the person who raised a concern still recognize their point in its account? We explore ways for people to reopen a question before the group acts.
+- **Self-improving AI** – We study how agents use feedback to change how they work. If a clinic teaches an agent to fill every slot, what could it learn from the patients who keep having to rebook? We compare ways to learn from that experience and test whether improvements last within the limits people set.
+- **AI We Can Trust** – We ask what evidence people need to understand and challenge an AI decision. Someone who spots a mistake can tell us where an explanation falls short. We want to know whether they can trace what happened and see that their correction changed the outcome.
+- **Developing with Agents** – We explore how software teams can use agents from the first brief through testing and release. We invite people who know the work firsthand to propose another way to solve the problem, then compare the designs with them while there’s still time to choose.
+
+## Leadership
+
+- [Fernando Koch, Ph.D.](https://www.fau.edu/engineering/about/directory/koch/)
+- [Borko Furht, Ph.D.](https://www.fau.edu/engineering/about/directory/furht/)
+
+[Meet the lab team](https://www.fau.edu/engineering/research/genilab/people)
+
+## Partners
+
+- NSF
+- Lamatic
+- Kinnami
+- aikolo
+- synergist
