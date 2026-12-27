@@ -9,7 +9,11 @@ Edit the existing [manifesto Google Doc](https://docs.google.com/document/d/1k-G
 
 ## Manifesto voice
 
-The lab has designated Prof. Rajj’s manifesto as the editorial reference for this document. Its title and source link are awaiting identification. For a revision that depends on that reference, obtain the text from the lab. Once verified, record the title and source here, together with observations about how the author states a position, develops an argument, handles uncertainty, and addresses readers. Carry those editorial choices into original GeniLab prose.
+The editorial reference is Rajkumar Buyya and coauthors, *A Manifesto for Future Generation Cloud Computing: Research Directions for the Next Decade*, ACM Computing Surveys 51(5), article 105. [Publication](https://doi.org/10.1145/3241737) · [Authors’ preprint](https://arxiv.org/abs/1711.09123).
+
+Use the research-agenda form. In the paper’s discussion of serverless computing, combining traditional and serverless services creates a design problem. The authors identify two things worth investigating: trade-offs in coordinating those services and the effects of choosing different underlying resources. This is a model for the level of specificity to aim for. In GeniLab’s discussion of delegation, for example, identify a decision that could pass to an agent, the authority a person would retain, and the evidence that could help a group judge the outcome. Develop GeniLab’s own language, examples, and commitments.
+
+Open each major argument with a position about the future of computing. Explain the capability or social change that makes the position consequential. Identify an unresolved tension and a comparison, observation, or test that would advance understanding. Vary the paragraph structure so the argument reads as a sustained collective declaration. Close by identifying what prospective collaborators can contribute to the inquiry.
 
 Write as the researchers making a collective declaration. Use “we” for a conviction the lab holds, a commitment it can make, or an uncertainty it wants to investigate. Develop each claim in connected paragraphs. Explain what follows from the claim and why it matters to someone who might join the inquiry. Use examples where they clarify a substantive point. Keep the voice direct, scholarly, and forward-looking. Avoid staged dialogue, ornamental scenes, fragments, strings of rhetorical questions, and negation followed by a counterclaim.
 
