@@ -8,9 +8,9 @@ When writing as the lab, speak in a collective “we.” Let readers meet someon
 
 ## Applying the direction
 
-1. **Open with the vision.** On the homepage, let a receptionist and a patient reframe a brief about filling appointments. In the manifesto, preserve the opening about digital computing and the colleague who can work Saturdays “for now.” Follow her account to the scheduling question the meeting missed.
-2. **Move from the example to four research questions.** Start with who contributes to a decision (*Thinking Together*), then ask how feedback changes the next decision (*Self-improving AI*). As the system changes, ask how people can inspect and correct its decisions (*AI We Can Trust*). Close with how a software team builds those choices into its development process (*Developing with Agents*). Describe the questions the lab wants to test without implying it has already answered them.
-3. **Close with the people doing the work.** Keep the two faculty profile links under Leadership and the link to the wider team. End with the five partners listed on the FAU homepage. The existing banner, portraits, and partner logos fit those same positions in the web layout.
+1. **Open with the vision.** On the homepage, start with frontier AI in business and society. Use an agent speaking for a team to show how an overlooked colleague can change a research question. In the manifesto, preserve the opening about digital computing and the colleague who can work Saturdays “for now.” Follow her account to the scheduling question the meeting missed.
+2. **Connect each research line to the published FAU agenda.** The public-facing labels correspond, in order, to social skills of intelligent agents, self-improvement after deployment, AI that can be challenged, and agent-oriented solution engineering. Start with who contributes to a decision (*Thinking Together*), then ask how feedback changes the next decision (*Self-improving AI*). As the system changes, ask how people can inspect and correct its decisions (*AI We Can Trust*). Close with how a software team builds those choices into its development process (*Developing with Agents*). Describe the questions the lab wants to test without implying it has already answered them.
+3. **Invite a research question, then introduce the people doing the work.** Keep the two faculty profile links under Leadership and the link to the wider team. End with the five partners listed on the FAU homepage. The existing banner, portraits, and partner logos fit those same positions in the web layout.
 
 ## Editorial sources
 
